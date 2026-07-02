@@ -1,0 +1,6 @@
+{
+  "name": "Modern Responsive Blog",
+  "description": "A modern, highly responsive blog website with smooth scrolling, dark mode toggle, interactive blog cards, and search filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
